@@ -1,89 +1,5 @@
 [
     {
-        "id": "sv_5751ae5011a0862bdc2368ed",
-        "title": "Närvaro vid Stockholm Rotaryklubbs 100-årsjubileum",
-        "participant": "Prins Carl Philip",
-        "location": "Grand Hôtel",
-        "date": "2026-10-19"
-    },
-    {
-        "id": "sv_57853b0a21a0adb42f1b23d73",
-        "title": "Närvaro vid Min Stora Dags \"En kväll för barn som kämpar\"",
-        "participant": "Prinsessan Madeleine",
-        "location": "Verandan, Skansen",
-        "date": "2026-10-20"
-    },
-    {
-        "id": "sv_57853b0a21a0adb42f1b23595",
-        "title": "Statsbesök från Singapore",
-        "participant": "Kungen",
-        "location": "Stockholm samt Göteborg",
-        "date": "2026-10-21"
-    },
-    {
-        "id": "sv_57853b0a21a0adb42f1b65dda",
-        "title": "Besök i Riga",
-        "participant": "Kronprinsessan",
-        "location": "Riga, Lettland",
-        "date": "2026-10-21"
-    },
-    {
-        "id": "sv_57853b0a21a0adb42f1b235c5",
-        "title": "Childhood Executive Committee Meeting",
-        "participant": "Drottningen",
-        "location": "",
-        "date": "2026-10-22"
-    },
-    {
-        "id": "sv_57853b0a21a0adb42f1b235dc",
-        "title": "Möte med Prins Daniels Fellowship",
-        "participant": "Prins Daniel",
-        "location": "Kungl. Ingenjörsvetenskapsakademien (IVA)",
-        "date": "2026-10-22"
-    },
-    {
-        "id": "sv_57853b0a21a0adb42f1b23612",
-        "title": "Möte med Prins Daniels Fellowship",
-        "participant": "Prins Daniel",
-        "location": "Kungl. Ingenjörsvetenskapsakademien (IVA)",
-        "date": "2026-10-23"
-    },
-    {
-        "id": "sv_57853b0a21a0adb42f1b23620",
-        "title": "Möte med Prins Daniels Fellowship",
-        "participant": "Prins Daniel",
-        "location": "Kungl. Ingenjörsvetenskapsakademien (IVA)",
-        "date": "2026-11-02"
-    },
-    {
-        "id": "sv_51abb6a6f1a162f0425f3fe88",
-        "title": "Styrgruppsmöte i Generation Pep",
-        "participant": "Prins Daniel",
-        "location": "Kungl. Slottet",
-        "date": "2026-11-02"
-    },
-    {
-        "id": "sv_57853b0a21a0adb42f1b238b0",
-        "title": "Prins Daniels Fellowships entreprenörsresa",
-        "participant": "Prins Daniel",
-        "location": "Gävle",
-        "date": "2026-11-04"
-    },
-    {
-        "id": "sv_5bf7e0901a1631b22629535",
-        "title": "Styrelsesammanträde i Skandia Idéer för livet",
-        "participant": "Prinsessan Sofia",
-        "location": "",
-        "date": "2026-11-04"
-    },
-    {
-        "id": "sv_546e802c61a157a850b03c9d",
-        "title": "Audiens för Ungerns talman H.E.  Ágnes Forsthoffer",
-        "participant": "Kronprinsessan",
-        "location": "Kungl. Slottet",
-        "date": "2026-11-04"
-    },
-    {
         "id": "sv_57853b0a21a0adb42f1b238e4",
         "title": "Möte med expert- ungdomsrådet i Kronprinsessparets stiftelse",
         "participant": "Kronprinsessan",
@@ -451,12 +367,19 @@
         "id": "sv_55d65c4971a1a18a16a115271",
         "title": "Närvaro vid utdelning av Childhoodpriset",
         "participant": "Drottningen",
+        "location": "Handelsbanken",
+        "date": "2026-12-01"
+    },
+    {
+        "id": "sv_563049f981a1f86525092753b",
+        "title": "Styrelsemöte i World Childhood Foundation",
+        "participant": "Drottningen",
         "location": "",
         "date": "2026-12-01"
     },
     {
         "id": "sv_55d65c4971a1a18a16a11528d",
-        "title": "Högtidliga audienser",
+        "title": "Högtidliga audienser: Grekland, Albanien, Costa Rica samt Montenegro",
         "participant": "Kungen",
         "location": "Kungl. Slottet",
         "date": "2026-12-02"
@@ -518,6 +441,13 @@
         "date": "2026-12-02"
     },
     {
+        "id": "sv_563049f981a1f86525092a80f",
+        "title": "Närvaro vid DI Gasellgalan samt utdelning av Årets supergasell",
+        "participant": "Prins Daniel",
+        "location": "Stockholms stadshus",
+        "date": "2026-12-02"
+    },
+    {
         "id": "sv_55d65c4971a1a18a16a11564e",
         "title": "Sammanträde i Stiftelsen Drottning Silvias jubileumsfond för forskning om barn och funktionshinder",
         "participant": "Drottningen",
@@ -532,6 +462,13 @@
         "date": "2026-12-03"
     },
     {
+        "id": "sv_568715a051a22b5545fe2f3b",
+        "title": "Besök till Changers Hub",
+        "participant": "Prins Daniel",
+        "location": "Changers Hub",
+        "date": "2026-12-03"
+    },
+    {
         "id": "sv_5751ae5011a0862bdc231078",
         "title": "Styrelsemöte i stiftelsen Silviahemmet",
         "participant": "Drottningen",
@@ -543,6 +480,13 @@
         "title": "Närvaro vid Sten A. Olssons stiftelse för forskning och kulturs 30-årsjubileum",
         "participant": "Kungen",
         "location": "Clarion Post Hotel, Göteborg",
+        "date": "2026-12-04"
+    },
+    {
+        "id": "sv_568715a051a22b5545fe2bff",
+        "title": "Regeringsskifteskonselj",
+        "participant": "Kungen",
+        "location": "Konseljsalen, Kungl. Slottet",
         "date": "2026-12-04"
     },
     {
