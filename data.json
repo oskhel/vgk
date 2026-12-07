@@ -1,156 +1,9 @@
 [
     {
-        "id": "sv_57853b0a21a0adb42f1b238e4",
-        "title": "Möte med expert- ungdomsrådet i Kronprinsessparets stiftelse",
-        "participant": "Kronprinsessan",
-        "location": "Kungl. Slottet",
-        "date": "2026-11-05"
-    },
-    {
-        "id": "sv_522aa69341a115b2b1142ceee",
-        "title": "Projektbesök tillsammans med World Childhood Foundation Brazil",
-        "participant": "Drottningen",
-        "location": "São Paulo, Brasilien",
-        "date": "2026-11-05"
-    },
-    {
-        "id": "sv_546e802c61a157a850b03d7f",
-        "title": "Möte med representanter från Svensk Form",
-        "participant": "Prins Carl Philip",
-        "location": "Skeppsholmen",
-        "date": "2026-11-05"
-    },
-    {
-        "id": "sv_546e802c61a157a850b03f39",
-        "title": "Styrelsemöte i stiftelsen Drottning Sophias skyddshem",
-        "participant": "Prinsessan Sofia",
-        "location": "Stockholm",
-        "date": "2026-11-05"
-    },
-    {
-        "id": "sv_51abb6a6f1a162f0425f3feb0",
-        "title": "Adeptträff med Prins Daniels Fellowship",
-        "participant": "Prins Daniel",
-        "location": "Northzone",
-        "date": "2026-11-05"
-    },
-    {
-        "id": "sv_522aa69341a115b2b1142cf05",
-        "title": "Närvaro vid World Childhood Foundation Brazils galamiddag",
-        "participant": "Kungen",
-        "location": "São Paulo, Brasilien",
-        "date": "2026-11-05"
-    },
-    {
-        "id": "sv_522aa69341a115b2b1142cf1a",
-        "title": "Närvaro vid uppmärksammandet av Sverige – Brasilien 200 år av diplomatiska relationer",
-        "participant": "Kungen",
-        "location": "São Paulo, Brasilien",
-        "date": "2026-11-06"
-    },
-    {
-        "id": "sv_55d65c4971a1a18a16a114bad",
-        "title": "Besök vid Försvarets radioanstalt (FRA)",
-        "participant": "Prins Carl Philip",
-        "location": "Försvarets radioanstalt (FRA)",
-        "date": "2026-11-09"
-    },
-    {
-        "id": "sv_57853b0a21a0adb42f1b65de8",
-        "title": "Närvaro vid de kungliga akademiernas seminarium \"Kultur, bildning och samhällsstyrka\"",
-        "participant": "Kungen",
-        "location": "Kungl. Slottet",
-        "date": "2026-11-10"
-    },
-    {
-        "id": "sv_57853b0a21a0adb42f1b65e27",
-        "title": "Global Child Forum Partner Advisory Board",
-        "participant": "Kungen",
-        "location": "Kungl. Slottet",
-        "date": "2026-11-11"
-    },
-    {
-        "id": "sv_57853b0a21a0adb42f1b65f6d",
-        "title": "Avskedsaudiens för Australiens ambassadör H.E. Ms Frances Sagala",
-        "participant": "Kungen",
-        "location": "Kungl. Slottet",
-        "date": "2026-11-11"
-    },
-    {
-        "id": "sv_5657434811a0eb6f137bad36",
-        "title": "Närvaro vid Gastronomiska akademiens höstsammankomst",
-        "participant": "Kungen",
-        "location": "Stockholm",
-        "date": "2026-11-11"
-    },
-    {
-        "id": "sv_546e802c61a157a850b03f4e",
-        "title": "Besök tillsammans med stiftelsen Musikbojen",
-        "participant": "Prins Carl Philip",
-        "location": "Lilla Erstagården",
-        "date": "2026-11-11"
-    },
-    {
-        "id": "sv_5bf7e0901a1631b22629527",
-        "title": "Besök vid Utrikespolitiska institutet",
-        "participant": "Kronprinsessan",
-        "location": "Utrikespolitiska institutet",
-        "date": "2026-11-11"
-    },
-    {
-        "id": "sv_546e802c61a157a850b03f5c",
-        "title": "Avskedsaudiens för Georgiens ambassadör H.E.    Mr Irakli Khutsurauli",
-        "participant": "Kungen",
-        "location": "Kungl. Slottet",
-        "date": "2026-11-11"
-    },
-    {
-        "id": "sv_5736421421a1a19e8d353b2f5",
-        "title": "Avskedsaudiens för Rwandas ambassadör H.E. Diane Gashumba",
-        "participant": "Kungen",
-        "location": "Kungl. Slottet",
-        "date": "2026-11-11"
-    },
-    {
         "id": "sv_57853b0a21a0adb42f1b65fc9",
         "title": "Närvaro vid invigning av SLU Lövsta lantbruksforsknings nya grisstallar",
         "participant": "Prins Carl Philip",
         "location": "SLU Lövsta lantbruksforskning",
-        "date": "2026-11-12"
-    },
-    {
-        "id": "sv_57853b0a21a0adb42f1b65fe5",
-        "title": "Styrelsemöte i stiftelsen Konung Carl XVI Gustafs 50-årsfond för vetenskap, teknik och miljö",
-        "participant": "Kungen",
-        "location": "Kungl. Slottet",
-        "date": "2026-11-12"
-    },
-    {
-        "id": "sv_57853b0a21a0adb42f1b6680d",
-        "title": "Närvaro vid Kungl. Krigsvetenskapsakademiens högtidssammankomst",
-        "participant": "Kungen",
-        "location": "Riddarhuset",
-        "date": "2026-11-12"
-    },
-    {
-        "id": "sv_57853b0a21a0adb42f1b6681e",
-        "title": "Närvaro vid Mentor Sveriges 30-årsjubileum",
-        "participant": "Drottningen",
-        "location": "Stockholm",
-        "date": "2026-11-12"
-    },
-    {
-        "id": "sv_546e802c61a157a850b03f77",
-        "title": "Företräde för Svenska Akademiens ständiga sekreterare Ingrid Carlberg",
-        "participant": "Kungen",
-        "location": "Kungl. Slottet",
-        "date": "2026-11-12"
-    },
-    {
-        "id": "sv_51abb6a6f1a162f0425f3f1d7",
-        "title": "Besök vid Kemikalieinspektionen",
-        "participant": "Kronprinsessan",
-        "location": "Kemikalieinspektionen, Sundbyberg",
         "date": "2026-11-12"
     },
     {
@@ -527,7 +380,7 @@
     {
         "id": "sv_55d65c4971a1a18a16a115948",
         "title": "Kungens middag för Nobelpristagarna",
-        "participant": "",
+        "participant": "Kungen",
         "location": "Kungl. Slottet",
         "date": "2026-12-11"
     },
